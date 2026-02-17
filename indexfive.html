@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice</title>
+
+    <style>
+        table {
+            width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        th {
+            border: 1px solid black;
+            padding: 16px;
+            font-size: 24px;
+            text-align: left;
+            background-color: lightskyblue;
+        }
+
+        table td {
+            border: 1px solid black;
+            padding: 16px;
+            font-size: 24px;
+            
+        }
+
+        #table {
+            border-collapse: collapse;
+            
+        }
+
+    </style>
+</head>
+<body>
+    <table id="table">
+        <tr>
+            <th colspan="3">Invoice #12345ABC</th>
+            <th>18 Jul 2019</th>
+        </tr>
+        <tr>
+            <td colspan="2"><b>Pay To:</b><br /> The Tech Park <br /> 
+                123 Willow Street <br /> 
+                Boulevard, LA 567892 
+            </td>
+            <td colspan="2"><b>Customer:</b> <br /> John Lark <br /> 
+                Dummy Apartments <br /> 276 Main Street 
+                <br /> Boulevard LA - 567892
+            </td>
+        </tr>
+
+        <tr>
+            <th>Name/Description</th>
+            <th>Qty.</th>
+            <th>MRP</th>
+            <th>Amount</th>
+        </tr>
+
+        <tr>
+            <td>Biryani</td>
+            <td>3</td>
+            <td>400</td>
+            <td>1200</td>
+        </tr>
+
+        <tr>
+            <td>Chocolate Shake</td>
+            <td>3</td>
+            <td>200</td>
+            <td>600</td>
+        </tr>
+
+        <tr>
+            <td colspan="3" bgcolor="lightskyblue"><b>Subtotal:</b></td>
+            <td>1800</td>
+        </tr>
+
+        <tr>
+            <td colspan="2" bgcolor="lightskyblue"><b>Tax:</b></td>
+            <td>10%</td>
+            <td>180</td>
+        </tr>
+
+        <tr>
+            <td colspan="3" bgcolor="lightskyblue"><b>Grand Total:</b></td>
+            <td>Rs 1620</td>
+        </tr>
+    </table>
+</body>
+</html>
